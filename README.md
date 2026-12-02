@@ -50,7 +50,7 @@ const genessis = {
 Siempre abierta a proyectos freelance de desarrollo web y diseño UX/UI ✨
 
 [![Behance](https://img.shields.io/badge/Behance-Portafolio-1769ff?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/GenessisGarcia)
-[![Instagram](https://img.shields.io/badge/Instagram-@genesisuxstudio-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/genesisuxstudio)
+[![Instagram](https://img.shields.io/badge/Instagram-genessisgarciaE4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/genessis1919)
 [![Gmail](https://img.shields.io/badge/Gmail-Contáctame-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:garciahernandezgenessis@gmail.com)
 
 ---
