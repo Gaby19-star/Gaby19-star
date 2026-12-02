@@ -5,7 +5,7 @@
 ### Full Stack Developer | Diseñadora UX/UI | Freelancer @ Genesis UX Studio
 
 [![Portafolio](https://img.shields.io/badge/Portfolio-Behance.net-1769ff?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/GenessisGarcia)
-[![Instagram](https://img.shields.io/badge/Instagram-genessisgarciaE4405F?style=for-the-badge&logo=instagram&logoColor=white)]((https://www.instagram.com/genessis1919))
+[![Instagram](https://img.shields.io/badge/Instagram-genessisgarciaE4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/genessis1919)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:garciahernandezgenessis@gmail.com)
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=A892D9&vCenter=true&width=600&lines=Bienvenido+a+mi+GitHub!;Full+Stack+Developer+%26+Dise%C3%B1adora+UX%2FUI;Transformando+ideas+en+productos+digitales;Siempre+aprendiendo+nuevas+tecnolog%C3%ADas)](https://git.io/typing-svg)
